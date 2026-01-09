@@ -23,7 +23,7 @@ Ensure you have the Rust toolchain installed.
 
 ```
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/omniscan.git
+git clone https://github.com/nixsh5/omniscan.git
 cd omniscan
 
 # Build the optimized release binary
