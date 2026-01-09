@@ -1,0 +1,30 @@
+[package]
+name = "hello-ratatui"
+version = "0.1.0"
+license = "MIT"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.100"
+bollard = "0.19.4"
+clap = { version = "4.5.54", features = ["derive"] }
+color-eyre = "0.6.3"
+crossterm = "0.29.0"
+figlet-rs = "0.1.5"
+git2 = "0.20.3"
+ratatui = "0.30.0"
+regex = "1.12.2"
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.148"
+sysinfo = "0.37.2"
+tokio = { version = "1.49.0", features = ["rt-multi-thread", "macros", "signal"] }
+tracing = "0.1.44"
+tracing-subscriber = "0.3.22"
+walkdir = "2.5.0"
+
+# Read the optimization guideline for more details: https://ratatui.rs/recipes/apps/release-your-app/#optimizations
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+strip = true
